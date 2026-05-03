@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="CinePop - Descubra os filmes mais populares e busque por seus favoritos">
+  <title>Cinema</title>
+  <link rel="icon" type="image/svg+xml" href="img/logo.svg">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="d-flex flex-column min-vh-100">
+  <!-- NAVBAR -->
+  <nav class="navbar navbar-dark bg-dark sticky-top shadow">
+    <div class="container-fluid container-lg">
+      <a class="navbar-brand fw-bold text-info d-flex align-items-center gap-2" href="#">
+        <i class="fas fa-film"></i> Cinema
+      </a>
+
+      <form id="form" class="d-flex w-50">
+        <input id="search" class="form-control me-2" type="search" placeholder="Buscar filme...">
+        <button class="btn btn-info text-white" type="submit">
+          <i class="fas fa-search"></i>
+        </button>
+      </form>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="container py-4 flex-grow-1">
+    <div id="main" class="row g-4">
+      <!-- filmes -->
+    </div>
+  </main>
+
+  <!-- FOOTER -->
+  <footer class="bg-dark text-center text-muted py-3 mt-auto">
+    <p class="mb-1">© 2023 CinePop</p>
+    <small class="text-info">Dados via <a href="https://www.themoviedb.org/" class="text-info">TMDb</a></small>
+  </footer>
+
+  <!-- LOADING -->
+  <div id="loading"
+    class="position-fixed top-0 start-0 w-100 h-100 bg-black bg-opacity-75 d-none justify-content-center align-items-center">
+    <div class="spinner-border text-info" role="status"></div>
+  </div>
+
+  <script src="script.js" defer></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
